@@ -151,7 +151,7 @@ Focuses on common ML/geo packages: `torch`, `numpy`, `pandas`, `geopandas`, `ras
 
 ---
 
-### `/buddy` — Your Claude Code companion
+### `/buddy2` — Your Claude Code companion
 
 Displays your companion: ASCII art, evolution stage, mood, lifetime bites, and session stats.
 
@@ -206,7 +206,7 @@ Displays your companion: ASCII art, evolution stage, mood, lifetime bites, and s
 | Alert | A hook blocked something |
 
 **Extra commands:**
-- `/buddy reset` — hatch a new companion (the old one is gone forever — good luck with rarity)
+- `/buddy2 reset` — hatch a new companion (the old one is gone forever — good luck with rarity)
 - The companion also shows compactly in the Claude Code **statusline** and in **Stop notifications**
 
 **Engine:** `Scripts/buddy.py` — all state in `~/.claude/buddy_state.json`
@@ -365,7 +365,7 @@ Switches Claude to terse, no-filler communication mode for the session. Eliminat
 
 - [Claude Code](https://claude.ai/claude-code)
 - `bash`
-- `python3` (used in hook scripts for JSON parsing, and for `/buddy`)
+- `python3` (used in hook scripts for JSON parsing, and for `/buddy2`)
 - `git`
 - `gcloud` — for `/gcp-status`
 - `ruff` or `black` — for `/lint-fix`

@@ -371,7 +371,7 @@ def status_line() -> None:
     """One-liner for the Claude Code statusline."""
     state = load_state()
     if state is None:
-        print("🥚 No buddy yet — run /buddy")
+        print("🥚 No buddy yet — run /buddy2")
         return
     animal     = state["animal"]
     name       = state["name"]
